@@ -1,0 +1,29 @@
+﻿{
+  "name": "THE CENTERLAEND",
+  "height": 5,
+  "width": 5,
+  "startFields": [
+  ],
+  "checkPoints": [
+  ],
+  "eye": {
+    "position": [0, 3],
+    "direction": "NORTH"
+  },
+  "holes": [
+  ],
+  "riverFields": [
+    {
+      "position": [3, 3],
+      "direction": "NORTH"
+    },
+    {
+      "position": [2, 3],
+      "direction": "WEST"
+    }
+  ],
+  "walls": [
+  ],
+  "lembasFields": [
+  ]
+}
